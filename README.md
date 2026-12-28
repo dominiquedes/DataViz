@@ -2,7 +2,7 @@
 
 Upload a CSV and get back a page of charts and basic analysis, without writing any code. DataViz is a Flask app that works out what kind of data is in each column and picks the charts to match.
 
-![Correlation heatmap generated from a cars dataset](docs/correlation-heatmap.png)
+[▶ Watch the demo video](dataviz-demo.mp4)
 
 ## What you get
 
